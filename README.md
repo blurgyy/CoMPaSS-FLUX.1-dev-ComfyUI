@@ -22,7 +22,7 @@ git clone https://github.com/blurgyy/CoMPaSS-FLUX.1-dev-ComfyUI.git
 
 2. Download the CoMPaSS weights for FLUX.1-dev from Hugging Face:
    - **FLUX.1-dev weights:** [https://huggingface.co/blurgy/CoMPaSS-FLUX.1](https://huggingface.co/blurgy/CoMPaSS-FLUX.1)
-   - Place the downloaded LoRA weights (`CoMPaSS-FLUX.1-converted.safetensors`) in your
+   - Place the downloaded LoRA weights (`CoMPaSS-FLUX.1-comfyui.safetensors`) in your
      ComfyUI `models/loras/` directory
 
 3. Restart ComfyUI or refresh your browser if ComfyUI is already running.
